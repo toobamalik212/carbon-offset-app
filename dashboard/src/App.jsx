@@ -1,7 +1,5 @@
 import { Navigate, Outlet, Route, Routes } from 'react-router'
 import Header from './components/Header.jsx'
-import Calculator from './pages/Calculator.jsx'
-import Results from './pages/Results.jsx'
 import HowWeCalculate from './pages/HowWeCalculate.jsx'
 import NotFound from './pages/NotFound.jsx'
 import Preview from './pages/Preview.jsx'
@@ -46,10 +44,11 @@ export default function App() {
         <Route path="/settings" element={<SettingsPage />} />
       </Route>
       <Route path="/metrics" element={<Navigate to="/dashboard" replace />} />
+      {/* Retired pages from the old calculator idea; Ecobex now tracks automatically */}
+      <Route path="/calculator" element={<Navigate to="/" replace />} />
+      <Route path="/results" element={<Navigate to="/" replace />} />
 
       <Route element={<LegacyLayout />}>
-        <Route path="/calculator" element={<Calculator />} />
-        <Route path="/results" element={<Results />} />
         <Route path="/how-we-calculate" element={<HowWeCalculate />} />
         {/* Design system showcase, for checking the Untitled UI components */}
         <Route path="/preview" element={<Preview />} />

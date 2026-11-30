@@ -1,8 +1,7 @@
 import { Link, NavLink } from 'react-router'
 
 const links = [
-  { to: '/calculator', label: 'Calculator' },
-  { to: '/results', label: 'Results' },
+  { to: '/dashboard', label: 'Dashboard' },
   { to: '/how-we-calculate', label: 'How we calculate' },
 ]
 
